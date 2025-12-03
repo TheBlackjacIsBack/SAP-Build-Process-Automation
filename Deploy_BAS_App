@@ -1,4 +1,4 @@
 At the upper folder of the webapp -> terminal -> npm install + npm run build
-At the root folder there is a .mtar file -> terminal -> mbt build
-At the mta archives folder, select the latest version .mtar ->
+At the root folder -> terminal -> mbt build
+At the mta archives folder, select the latest version .mtar -> deploy mta archive
 ** If you want to deploy it on another space, terminal -> cf login **
